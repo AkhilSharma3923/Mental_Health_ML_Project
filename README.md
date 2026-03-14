@@ -49,8 +49,6 @@ I’m **Akhil Sharma**, a **Full-Stack MERN Developer** specializing in building
 ---
 
 ## 📊 GitHub Stats
-![](https://github-readme-stats.vercel.app/api?username=AkhilSharma3923&theme=dark&hide_border=false&include_all_commits=true&count_private=true)  
-![](https://nirzak-streak-stats.vercel.app/?user=AkhilSharma3923&theme=dark&hide_border=false)  
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=AkhilSharma3923&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)  
 
 ---
